@@ -13,7 +13,7 @@ Eleven addons for World of Warcraft: Forever, and a small program that installs 
 | Major Blacklist Alert | A blacklist shared by everyone with the addon, so you're warned before you group; blacklist anyone you played with, or everyone who left your group, in one click | `/mbl` |
 | Major Attune Alert | Which dungeons and raids you're not attuned to, with an arrow to follow | `/maa` |
 | Major Mob Alert | In dungeons: who to kill first and why, and one key that marks the pull | `/mma` |
-| Major Fish Alert | One key fishes for you (gear, the lure and fishing food the water needs, cast, reel in); a fishing atlas of every water's catches and gold an hour, marked on your map; what you're catching, gold an hour, how fast your skill climbs, and where and when every fish bites | `/mfa` |
+| Major Fish Alert | One key fishes for you (gear, the lure and fishing food the water needs, cast, reel in); a fishing atlas of every water's catches and gold an hour, marked on your map; what you're catching, gold an hour, how fast your skill climbs, where and when every fish bites, and a big alert before and as the Sunday fishing contest starts | `/mfa` |
 | Major Farm Alert | Where to farm for gold: the best farms for you at today's prices on your map, quiet ones and ones where another layer pays, and what you really make there | `/mfarm` |
 
 ## Install (Windows)
