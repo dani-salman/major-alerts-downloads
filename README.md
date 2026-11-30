@@ -1,6 +1,6 @@
 # Major Alerts for WoW Forever
 
-Eleven addons for World of Warcraft: Forever, and a small program that installs them and keeps them up to date. One minimap button opens a menu of all of them (`/major`).
+Twelve addons for World of Warcraft: Forever, and a small program that installs them and keeps them up to date. One minimap button opens a menu of all of them (`/major`).
 
 | Addon | What it does | In game |
 |---|---|---|
@@ -15,6 +15,7 @@ Eleven addons for World of Warcraft: Forever, and a small program that installs 
 | Major Mob Alert | In dungeons: who to kill first and why, and one key that marks the pull | `/mma` |
 | Major Fish Alert | One key fishes for you (gear, the lure and fishing food the water needs, cast, reel in); a fishing atlas of every water's catches and gold an hour, marked on your map; what you're catching, gold an hour, how fast your skill climbs, where and when every fish bites, and a big alert before and as the Sunday fishing contest starts | `/mfa` |
 | Major Farm Alert | Where to farm for gold: the best farms for you at today's prices on your map, quiet ones and ones where another layer pays, and what you really make there | `/mfarm` |
+| Major Mail Alert | Mail to your own characters in a click: at a mailbox, pick an item and who it goes to, and every stack of it in your bags is sent; it knows your characters and remembers what usually goes to whom | `/mmail` |
 
 ## Install (Windows)
 
