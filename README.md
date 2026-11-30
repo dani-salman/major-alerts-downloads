@@ -15,7 +15,7 @@ Twelve addons for World of Warcraft: Forever, and a small program that installs 
 | Major Mob Alert | In dungeons: who to kill first and why, and one key that marks the pull | `/mma` |
 | Major Fish Alert | One key fishes for you (gear, the lure and fishing food the water needs, cast, reel in); a fishing atlas of every water's catches and gold an hour, marked on your map; what you're catching, gold an hour, how fast your skill climbs, where and when every fish bites, and a big alert before and as the Sunday fishing contest starts | `/mfa` |
 | Major Farm Alert | Where to farm for gold: the best farms for you at today's prices on your map, quiet ones and ones where another layer pays, and what you really make there | `/mfarm` |
-| Major Mail Alert | Mail to your own characters in a click: an item, everything of a kind or worth under an amount, to one character or each to whoever uses it (herbs to your alchemist, ore to your blacksmith); keep some back; gold to your alts; item tooltips show what your alts hold; a warning before mail runs out in an alt's mailbox | `/mmail` |
+| Major Mail Alert | Mail to your own characters in one click: tick an item, several, everything of a kind or worth under an amount, to one character or each to whoever uses it (herbs to your alchemist, ore to your blacksmith) - one click of Send sends as many mails as it takes; keep some back; gold to your alts; item tooltips show what your alts hold; a warning before mail runs out in an alt's mailbox | `/mmail` |
 
 ## Install (Windows)
 
