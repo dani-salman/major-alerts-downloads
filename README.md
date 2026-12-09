@@ -1,6 +1,6 @@
 # Major Alerts for WoW Forever
 
-Thirteen addons for World of Warcraft: Forever, and a small program that installs them and keeps them up to date. One minimap button opens a menu of all of them (`/major`).
+Fourteen addons for World of Warcraft: Forever, and a small program that installs them and keeps them up to date. One minimap button opens a menu of all of them (`/major`).
 
 | Addon | What it does | In game |
 |---|---|---|
@@ -17,6 +17,7 @@ Thirteen addons for World of Warcraft: Forever, and a small program that install
 | Major Farm Alert | Where to farm for gold: the best farms for you at today's prices on your map, quiet ones and ones where another layer pays, and what you really make there | `/mfarm` |
 | Major Mail Alert | Mail to your own characters in one click: tick an item, several, everything of a kind or worth under an amount, to one character or each to whoever uses it (herbs to your alchemist, ore to your blacksmith) - one click of Send sends as many mails as it takes; keep some back; gold to your alts; item tooltips show what your alts hold; a warning before mail runs out in an alt's mailbox | `/mmail` |
 | Major Portal Alert | Need a portal? One click finds the level 60 mages where you are; in a city, mages selling portals in trade chat show up by themselves, cheapest first; each click opens your whisper to the next with your message already written, and answers come back green with an Invite button | `/mportal` |
+| Major Cooking Alert | Gold from cooking: every food by what it makes you in 15 minutes (the time one Iron Oven lasts) after the auction house's cut, with your Master Chef extra results and your own cooking pace; how many of each sell a day, measured from your auction house scans; the foods raiders buy before a raid; type how many cooks and Add puts their materials on your shopping list, priced as you'd really buy that many; and an alert when your Iron Oven is ready again | `/mcook` |
 
 ## Install (Windows)
 
