@@ -46,7 +46,7 @@ The addons themselves stay until you delete their folders, or untick them in the
 
 ## Without the program (or on a Mac)
 
-Download **[MajorAlerts.zip](https://github.com/dani-salman/major-alerts-downloads/releases/latest/download/MajorAlerts.zip)** and unzip its ten folders into `World of Warcraft/_forever_/Interface/AddOns`. The zip also has a README with everything each addon does. You'll need to do this again for each update.
+Download **[MajorAlerts.zip](https://github.com/dani-salman/major-alerts-downloads/releases/latest/download/MajorAlerts.zip)** and unzip its `Major...` folders into `World of Warcraft/_forever_/Interface/AddOns`. The zip also has a README with everything each addon does. You'll need to do this again for each update.
 
 ## If something goes wrong
 
