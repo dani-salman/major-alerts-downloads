@@ -28,6 +28,8 @@ Fourteen addons for World of Warcraft: Forever, and a small program that install
 
 Leave **Keep my addons up to date automatically** ticked and that's the last time you do anything. About once an hour it checks for a new version and installs it, with one small notification when an update has gone in. If WoW is open at the time, type `/reload` in game to load it.
 
+The program keeps itself up to date too, from version 1.7.0: when a newer one is on this page, its copy replaces itself with it (only if the download matches the checksum published with it). If you installed before 1.7.0, download and open the program once more so it can take over from there.
+
 ## What it touches on your PC
 
 - The `Major...` folders in `World of Warcraft\_forever_\Interface\AddOns`. Nothing else in there, and never your saved settings.
