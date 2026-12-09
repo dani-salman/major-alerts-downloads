@@ -17,7 +17,7 @@ Fourteen addons for World of Warcraft: Forever, and a small program that install
 | Major Farm Alert | Where to farm for gold: the best farms for you at today's prices on your map, quiet ones and ones where another layer pays, and what you really make there | `/mfarm` |
 | Major Mail Alert | Mail to your own characters in one click: tick an item, several, everything of a kind or worth under an amount, to one character or each to whoever uses it (herbs to your alchemist, ore to your blacksmith) - one click of Send sends as many mails as it takes; keep some back; gold to your alts; item tooltips show what your alts hold; a warning before mail runs out in an alt's mailbox | `/mmail` |
 | Major Portal Alert | Need a portal? One click finds the level 60 mages where you are; in a city, mages selling portals in trade chat show up by themselves, cheapest first; each click opens your whisper to the next with your message already written, and answers come back green with an Invite button | `/mportal` |
-| Major Cooking Alert | Gold from cooking: every food by what it makes you in 15 minutes (the time one Iron Oven lasts) after the auction house's cut, with your Master Chef extra results and your own cooking pace; how many of each sell a day, measured from your auction house scans; the foods raiders buy before a raid; type how many cooks and Add puts their materials on your shopping list, priced as you'd really buy that many; and an alert when your Iron Oven is ready again | `/mcook` |
+| Major Cooking Alert | Gold from cooking: every food by what it makes you in 15 minutes (the time one Iron Oven lasts) after the auction house's cut, with your Master Chef extra results and your own cooking pace; how many of each sell a day at your auction house (downloaded by this updater once you pick your realm type, or measured from your own scans); the foods raiders buy before a raid; type how many cooks and Add puts their materials on your shopping list, priced as you'd really buy that many; and an alert when your Iron Oven is ready again | `/mcook` |
 
 ## Install (Windows)
 
@@ -31,10 +31,11 @@ Leave **Keep my addons up to date automatically** ticked and that's the last tim
 ## What it touches on your PC
 
 - The `Major...` folders in `World of Warcraft\_forever_\Interface\AddOns`. Nothing else in there, and never your saved settings.
-- Its own folder, `%LOCALAPPDATA%\MajorAlertsUpdater` (a copy of the program, a small settings file and a log).
+- Major Cooking Alert's saved settings are read, never changed: once you pick your realm type in its window, they name your auction house (for example "EU, Normal realms, Horde") and the foods and their materials. It downloads those items' sales at that auction house from [auctionhouse.tk.gg](https://auctionhouse.tk.gg) (built from Blizzard's hourly auction house data) into `MajorCookingAlert\SalesData.lua`. Nothing about you is sent.
+- Its own folder, `%LOCALAPPDATA%\MajorAlertsUpdater` (a copy of the program, a small settings file, a log and the last sales numbers).
 - One Windows scheduled task called "Major Alerts Updater", and a Start menu shortcut with the same name.
 
-It doesn't need administrator rights, and it only ever downloads from this page.
+It doesn't need administrator rights, and it only ever downloads from this page and, for Major Cooking Alert, the sales site above.
 
 ## Turning it off
 
